@@ -1,0 +1,6 @@
+name: 1 - Local
+variables:
+  - name: secretApiToken
+    value: your-secret-api-token
+  - name: url
+    value: http://localhost:3040

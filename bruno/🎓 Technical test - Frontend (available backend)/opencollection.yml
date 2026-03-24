@@ -1,0 +1,12 @@
+opencollection: 1.0.0
+
+info:
+  name: "🎓 Technical test : Frontend (available backend)"
+
+request:
+  auth:
+    type: apikey
+    key: x-api-token
+    value: "{{secretApiToken}}"
+    placement: header
+bundled: false
